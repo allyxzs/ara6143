@@ -1,0 +1,10 @@
+name: ara6143
+version: 0.1.0
+authors:
+  - allyxzs
+description: "ARA 6143 · Guide · Music & Listening — Crystal core, local-first, trilingual (EN/PT/ES) leisure agent"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6143:
+    main: src/main.cr
